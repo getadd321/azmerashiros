@@ -44,6 +44,9 @@
     navToggle.classList.toggle("is-open", isOpen);
     navToggle.setAttribute("aria-expanded", String(isOpen));
   });
+  document.addEventListener("keydown", e=>{
+    if(e.key==="Escape" && primaryNav.classList.contains("is-open")){navToggle.click();navToggle.focus();}
+  });
   primaryNav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       primaryNav.classList.remove("is-open");
@@ -77,12 +80,13 @@
      5. i18n — English / Amharic dictionary
   --------------------------------------------------------------------- */
   const I18N = {
+    "visit.branches": {en:"Bole & Hayahulet",am:"ቦሌ እና ሃያ ሁለት"},
     "a11y.skip": { en: "Skip to main content", am: "ወደ ዋናው ይዘት ዝለል" },
 
     "nav.about": { en: "About", am: "ስለ እኛ" },
     "nav.menu": { en: "Menu", am: "ሜኑ" },
     "nav.catering": { en: "Catering", am: "ግብዣ አገልግሎት" },
-    "nav.reserve": { en: "Reserve", am: "ማስያዣ" },
+    "nav.reserve": { en: "Reserve", am: "ቦታ ያስይዙ" },
     "nav.gallery": { en: "Gallery", am: "ማዕከለ ስዕላት" },
     "nav.location": { en: "Location", am: "አድራሻ" },
     "nav.mill": {
@@ -142,7 +146,7 @@
 
     "hero.title": { en: "Azmera Shiro", am: "አዝመራ ሽሮ" },
     "hero.eyebrow": { en: "Bole · Hayahulet · Addis Ababa · Since 2007 E.C.", am: "ቦሌ · ሃያሁለት · አዲስ አበባ · ከ2007 ዓ.ም. ጀምሮ" },
-    "hero.tagline": { en: "Authentic Ethiopian Flavors, Served Fresh Every Day", am: "ትክክለኛ የኢትዮጵያ ጣዕም፣ በየቀኑ ትኩስ ሆኖ ይቀርባል" },
+    "hero.tagline": {"en": "Slow-simmered shiro, soft injera and a table to share in Addis Ababa.", "am": "በቀስታ የበሰለ ሽሮና ለስላሳ እንጀራ ከወዳጅ ዘመድ ጋር በአንድ ማዕድ።"},
     "hero.viewMenu": { en: "View Menu", am: "ሜኑ ይመልከቱ" },
     "hero.orderCatering": { en: "Order Catering", am: "ግብዣ ያዙዙ" },
     "hero.contactUs": { en: "Contact Us", am: "ያግኙን" },
@@ -150,8 +154,8 @@
     "about.eyebrow": { en: "Our Story", am: "ታሪካችን" },
     "about.title": { en: "A table set with tradition", am: "በደንብ የተዘጋጀ ማዕድ" },
     "about.lead": {
-      en: "Azmera Shiro is a traditional Ethiopian restaurant specializing in delicious homemade shiro, fasting foods, traditional dishes, seed juices, and catering services for weddings, meetings, birthdays, and special events.",
-      am: "አዝመራ ሽሮ ወግ እና ባህል የጠበቀ ልዩ ጣዕም ያላቸው የጾም ምግቦች፣ የፍስክ ምግቦች፣ የተልባና ሱፍ ጭማቂዎችን እንዲሁም ለሰርግ፣ ለስብሰባ፣ ለልደት እና ለልዩ ዝግጅቶች ካተሪንግ ወይም የግብዣ አገልግሎትን የሚያቀርብ የኢትዮጵያ ምግብ ቤት ነው።"
+      en: "Azmera Shiro is a traditional Ethiopian restaurant specializing in delicious shiro, vegan and non-vegan foods, traditional dishes, and catering services for weddings, meetings, birthdays, and special events.",
+      am: "አዝመራ ሽሮ ወግ እና ባህል የጠበቀ ልዩ ጣዕም ያላቸው የጾምና የፍስክ ምግቦች፤ እንዲሁም ለሰርግ፣ ለስብሰባ፣ ለልደት እና ለልዩ ዝግጅቶች ካተሪንግ ወይም የግብዣ አገልግሎትን የሚያቀርብ የኢትዮጵያ ምግብ ቤት ነው።"
     },
     "about.point1.title": { en: "Special shiro", am: "ልዩ ሽሮ" },
     "about.point1.desc": { en: "Slow-ground berbere and chickpea flour, simmered daily", am: "በጥንቃቄ በተቀመመ በርበሬ እና የሽንብራ ዱቄት፣ በየቀኑ የሚቀርብ" },
@@ -164,15 +168,15 @@
     "menu.title": { en: "Our Menu", am: "ሜኑያችን" },
     "menu.searchPlaceholder": { en: "Search dishes… (e.g. tibs, shiro, coffee)", am: "ምግብ ይፈልጉ… (ለምሳሌ ጥብስ፣ ሽሮ፣ ቡና)" },
     "menu.catAll": { en: "All", am: "ሁሉም" },
-    "menu.catFasting": { en: "Vegan", am: "የጾም" },
-    "menu.catNonfasting": { en: "Non-vegan", am: "የፍስክ" },
+    "menu.catFasting": { en: "Fasting Food", am: "የጾም" },
+    "menu.catNonfasting": { en: "Non-fasting", am: "የፍስክ" },
     "menu.catBreakfast": { en: "Breakfast", am: "ቁርስ" },
-    "menu.catCoffee": { en: "Coffee & Milk", am: "ቡና፟ወተት" },
-    "menu.catTea": { en: "Tea", am: "ሻይ" },
-    "menu.catJuice": { en: "Juice", am: "ጭማቂ" },
-    "menu.catSoft": { en: "Soft Drinks", am: "ለስላሳ" },
-    "menu.catIced": { en: "Iced Drinks", am: "አይስቲ፟ኮፊ" },
-    "menu.catExtras": { en: "Wine & Beer", am: "ወይን፟ቢራ" },
+    "menu.catCoffee": { en: "Hot Drinks", am: "ትኩስ ነገር" },
+    //"menu.catTea": { en: "Tea", am: "ሻይ" },
+    //"menu.catJuice": { en: "Juice", am: "ጭማቂ" },
+    "menu.catSoft": { en: "Cold Drinks", am: "ቀዝቃዛ ነገር" },
+    //"menu.catIced": { en: "Ice Tea-Coffee", am: "አይስቲ፟ኮፊ" },
+    "menu.catExtras": { en: "Wine/Beer", am: "ወይን/ቢራ" },
     "menu.empty": { en: "No dishes match your search. Try another word or category.", am: "ምንም ምግብ አልተገኘም። ሌላ ቃል ወይም ምድብ ይሞክሩ።" },
 
     "catering.eyebrow": { en: "For Every Occasion", am: "ለማንኛውም ዝግጅት" },
@@ -196,15 +200,16 @@
     "catering.bookBtn": { en: "Book Catering", am: "ግብዣ ይያዙ" },
 
     "reserve.eyebrow": { en: "Book a Table", am: "ጠረጴዛ ይያዙ" },
-    "reserve.title": { en: "Reserve Your Seat at Azmera", am: "በአዝመራ ላይ ቦታዎን ያስይዙ" },
+    "reserve.title": { en: "Reserve Your Seat at Azmera", am: "በአዝመራ ቦታዎን ያስይዙ" },
     "reserve.desc": {
       en: "Tell us when you're coming and how many are joining — we'll have your table ready. For groups over 15, please call us directly so we can prepare properly.",
       am: "መቼ እንደሚመጡ እና ለስንት ሰው ይንገሩን — ጠረጴዛዎ ዝግጁ ይሆናል። ከ15 በላይ ለሆኑ እንግዶች እባክዎ በቀጥታ ይደውሉልን።"
     },
     "reserve.hoursLabel": { en: "Hours", am: "ሰዓታት" },
     "reserve.hoursValue": { en: "Monday – Sunday, 7:00 AM – 10:00 PM", am: "ሰኞ – እሁድ፣ 1:00 ጠዋት – 4:00 ማታ" },
-    "reserve.phoneLabel": { en: "Phone", am: "ስልክ" },
-    "reserve.whatsappNote": { en: "Tapping the button below opens WhatsApp with your details filled in — just hit send to reach us.", am: "ከታች ያለውን ቁልፍ ሲነኩ ዝርዝርዎ የተሞላበት ዋትስአፕ ይከፈታል — ለመላክ ብቻ ይጫኑ።" },
+    "reserve.phoneLabel": { en: "Bole Atlas", am: "ቦሌ አትላስ" },
+    "reserve.phoneLabel1": { en: "Haya Hulet", am: "ሃያ ሁለት" },
+    "reserve.whatsappNote": { en: "Tapping the button below opens WhatsApp with your details filled in — just hit send to reach us.", am: "ከታች ያለውን በተን ሲነኩ ዝርዝርዎ የተሞላበት ዋትስአፕ ይከፈታል — ለመላክ ብቻ ይጫኑ።" },
 
     "form.name": { en: "Full Name", am: "ሙሉ ስም" },
     "form.phone": { en: "Phone Number", am: "ስልክ ቁጥር" },
@@ -248,10 +253,10 @@
     "reviews.eyebrow": { en: "What Guests Say", am: "እንግዶቻችን ምን ይላሉ" },
     "reviews.title": { en: "Customer Reviews", am: "የደንበኞች አስተያየት" },
     "reviews.r1": { en: "\u201cThe special shiro tastes exactly like my grandmother's. This is my family's go-to spot for Sunday lunch.\u201d", am: "\u201cየስፔሻል ሽሮው ጣዕም እንደ አያቴ ሽሮ ነው። ለቤተሰቤ የእሁድ ምሳ መደበኛ ቦታችን ነው።\u201d" },
-    "reviews.r2": { en: "\u201cCatered our office retreat and every single tray came back empty. Punctual, generous portions, great flavor.\u201d", am: "\u201cየቢሮ ዝግጅታችንን ቡፌ ሲያቀርቡ፣ ሁሉም ትሪ ባዶ ሆኖ ተመልሷል። በሰዓቱ፣ በልግስና እና ጣፋጭ።\u201d" },
+    "reviews.r2": { en: "\u201cCatered our office retreat and every single tray came back empty. Punctual, more than enough portions, great flavor.\u201d", am: "\u201cየቢሮ ዝግጅታችንን ቡፌ ሲያቀርቡ፣ ሁሉም ትሪ ባዶ ሆኖ ተመልሷል። ሰዓት አክባሪ፣ ሙሉ እና ጣፋጭ።\u201d" },
     "reviews.r2role": { en: "Corporate Client", am: "የድርጅት ደንበኛ" },
-    "reviews.r3": { en: "\u201cWarm staff, cozy interior, and a coffee ceremony that made our anniversary dinner feel truly special.\u201d", am: "\u201cደግ ሰራተኞች፣ ምቹ አካባቢ እና የጋብቻ በዓላችንን ልዩ ያደረገው አቀራረብ፣ ጣዕም እና የቡና ሥነ ሥርዓት።\u201d" },
-    "reviews.r4": { en: "\u201cBest fasting menu in Bole. Big portions, fresh ingredients, and they never rush you out.\u201d", am: "\u201cበቦሌ ምርጥ የጾም ሜኑ። በየአይነቱ፣ ትኩስ ግብዓት እና በደንብ የተዘጋጀ።\u201d" },
+    "reviews.r3": { en: "\u201cWarm staff, amayzing decoration,full buffet and coffee ceremony that made our anniversary feel truly special.\u201d", am: "\u201cደግ ሰራተኞች በምቹ አዘገጃጀት የጋብቻ በዓላችንን ልዩና የሚያምር አድርገውታል፣ የምግቡ ዓይነትና ጣዕም እንዲሁም የቡና ሥነ ሥርዓቱ ወደነዋል።\u201d" },
+    "reviews.r4": { en: "\u201cBest fasting menu in Bole. Big portions, fresh ingredients, and they never rush you out.\u201d", am: "\u201cበቦሌ ምርጥ የጾም ሜኑ። በየአይነቱ፣ ትኩስ እና በደንብ የተዘጋጀና ተረጋገተው የሚመገቡት።\u201d" },
 
     "faq.eyebrow": { en: "Good to Know", am: "ጠቃሚ መረጃ" },
     "faq.title": { en: "Frequently Asked Questions", am: "ተደጋጋሚ ጥያቄዎች" },
@@ -266,7 +271,7 @@
     "faq.q5": { en: "Do you accept large group bookings?", am: "በቡድን ለሚመጡ ቦታ ወይም ጠረጴዛ ማስያዝ ይቻላል?" },
     "faq.a5": { en: "We regularly host groups of 20–100+ for celebrations and corporate events. Call ahead so our team can prepare seating and menu in advance.", am: "ከ20–100+ እንግዶችን ለበዓላት እና ለተለያዩ ዝግጅቶች እናስተናግዳለን። ቡድናችን ቦታ እና ምግብ አስቀድሞ እንዲያዘጋጅ ቀድመው ይደውሉ።" },
 
-    "footer.tagline": { en: "Authentic Ethiopian flavors, served fresh every day, in Bole & Hayahulet, Addis Ababa.", am: "ትክክለኛ የኢትዮጵያ ጣዕም፣ በየቀኑ ትኩስ ሆኖ በቦሌና በ22፣ አዲስ አበባ ይቀርባል።" },
+    "footer.tagline": { en: "Authentic Ethiopian flavors, served fresh every day, in Bole & 22, Addis Ababa.", am: "ትክክለኛ የኢትዮጵያ ጣዕም፣ በየቀኑ ትኩስ ሆኖ በቦሌና በሃያሁለት ይቀርባል።" },
     "footer.quickLinks": { en: "Quick Links", am: "ፈጣን አገናኞች" },
     "footer.hours": { en: "Hours", am: "ሰዓታት" },
     "footer.hoursValue1": { en: "Monday – Sunday", am: "ሰኞ – እሁድ" },
@@ -308,7 +313,7 @@
       btn.setAttribute("aria-pressed", String(isActive));
     });
 
-    if (isMill) return;
+    if (isMill) { showProducts(); return; }
     renderMenu();
     updateGalleryCaptionIfOpen();
   }
@@ -324,42 +329,97 @@
     fasting: { en: "Fasting Food", am: "የጾም ምግቦች" },
     nonfasting: { en: "Non-Fasting", am: "የፍስክ ምግቦች" },
     breakfast: { en: "Breakfast", am: "ቁርስ" },
-    coffee: { en: "Hot Coffee", am: "የቡና ነገሮች" },
-    tea: { en: "Hot Drinks", am: "የሻይ ነገሮች" },
-    juice: { en: "Juice", am: "ጭማቂ" },
-    soft: { en: "Soft Drinks", am: "ለስላሳ መጠጦች" },
-    iced: { en: "Iced Drinks", am: "የበረዶ መጠጦች" },
-    extras: { en: "Wine & Beer", am: "ወይን፟ቢራ" },
+    coffee: { en: "Hot Drinks", am: "ትኩስ ነገር" },
+    //tea: { en: "Hot Drinks", am: "የሻይ ነገሮች" },
+    //juice: { en: "Juice", am: "ጭማቂ" },
+    soft: { en: "Cold Drinks", am: "ቀዝቃዛ ነገሮች" },
+   // iced: { en: "Iced Drinks", am: "የበረዶ መጠጦች" },
+    extras: { en: "Wine/Beer", am: "ወይን/ቢራ" },
   };
 
   const isMill = document.body.classList.contains("mill");
-  if (isMill) {
-    applyLanguage(currentLang);
-    document.querySelectorAll(".mill-photo").forEach(photo => {
-      const extensions = ["jpg", "webp", "png", "jpeg"];
-      const loadNext = () => {
-        const ext = extensions.shift();
-        if (ext) photo.src = `images/${photo.dataset.product}.${ext}`;
-        else photo.remove();
-      };
-      photo.addEventListener("error", loadNext);
-      photo.addEventListener("load", () => {
-        photo.hidden = false;
-        photo.closest("article").classList.add("has-photo");
-      });
-      loadNext();
-    });
-    return;
+  const siteKeys = ["hero.title","hero.tagline","about.title","about.lead","catering.title","catering.lead","mill.intro","mill.note"];
+  let products = [{"image":"images/spice-mill/berbere.jpg","english":"Berbere · Red Pepper","amharic":"በርበሬ","description":"Add warmth and color to misir wot or a slow-cooked stew.","descriptionAm":"ለምስር ወጥና ለቀይ ወጥ ጣዕምና ቀለም ይሰጣል።"},{"image":"images/spice-mill/shiro.jpg","english":"Shiro Powder","amharic":"ሽሮ","description":"Whisk into simmering water with sautéed onions for a smooth shiro wot.","descriptionAm":"ከተቁላላ ሽንኩርትና ከፈላ ውሃ ጋር በማማሰል ለስላሳ ሽሮ ወጥ ያዘጋጁ።"},{"image":"images/spice-mill/quanta.jpg","english":"Dried Meat · Quanta","amharic":"ቋንጣ","description":"Cook with berbere and torn injera for quanta firfir.","descriptionAm":"ከበርበሬና ከተቆራረጠ እንጀራ ጋር በማብሰል የቋንጣ ፍርፍር ያዘጋጁ።"},{"image":"images/spice-mill/injera.jpg","english":"Injera","amharic":"እንጀራ","description":"Serve with shiro and vegetables or tear into pieces for firfir.","descriptionAm":"ከሽሮና ከአትክልት ጋር ያቅርቡ ወይም ለፍርፍር ይጠቀሙበት።"},{"image":"images/spice-mill/turmeric.jpg","english":"Turmeric","amharic":"እርድ","description":"Give alicha wot its golden color and mild, earthy flavor.","descriptionAm":"ለአልጫ ወጥ ወርቃማ ቀለምና ለስላሳ ጣዕም ይሰጣል።"}].map(normalize);
+  function normalize(row) {
+    return {cat:row.category,photo:row.image||"",en:{name:row.english,desc:row.description},am:{name:row.amharic,desc:row.descriptionAm}};
   }
-  const MENU = [
+  function imagePath(path) {
+    return typeof path==="string" && /^\/?images\/(?!.*\.\.)[^?#:\\]+\.(jpe?g|png|webp|avif|gif)$/i.test(path) ? path.replace(/^\//,"") : "";
+  }
+  function drawCards(grid,items) {
+    const fragment=document.createDocumentFragment();
+    for(const item of items) {
+      const t=item[currentLang];
+      const card=document.createElement("article");
+      card.className="menu-card";
+      card.innerHTML='<div class="menu-card__img-wrap"><span class="menu-card__cat"></span><img loading="lazy" width="500" height="375"></div><div class="menu-card__body"><div class="menu-card__top"><h3 class="menu-card__name"></h3></div></div>';
+      card.querySelector("span").textContent=(isMill?I18N["nav.mill"]:CATEGORY_LABELS[item.cat])[currentLang];
+      card.querySelector("h3").textContent=t.name;
+      if(t.desc){
+        const p=document.createElement("p");
+        p.className="menu-card__desc";p.textContent=t.desc;
+        card.querySelector(".menu-card__body").append(p);
+      }
+      const img=card.querySelector("img");
+      img.alt=t.name;
+      const path=imagePath(item.photo ?? ("images/menu/"+item.img+".jpg"));
+      const sources=path?[path]:[];
+      if(isMill && /^images\/spice-mill\/[a-z]+\.jpg$/.test(path)){
+        for(const folder of ["images/spice-mill/","images/"]){
+          for(const ext of ["jpg","webp","png","jpeg"]){
+            const src=folder+path.split("/").pop().replace(/jpg$/,ext);
+            if(src!==path)sources.push(src);
+          }
+        }
+      }
+      sources.push("images/menu/placeholder.jpg");
+      function next(){ if(sources.length===1)img.onerror=null;img.src=sources.shift(); }
+      img.onerror=next;next();
+      fragment.append(card);
+    }
+    grid.replaceChildren(fragment);
+  }
+  function showProducts(){drawCards(document.getElementById("products"),products);}
+  function loadContent(){
+    if(location.protocol==="file:")return;
+    async function readContent(name,apply){
+      try{
+        const r=await fetch("content/"+name+".json",{cache:"no-cache"});
+        if(!r.ok)throw Error(r.status);
+        apply(await r.json());
+      }catch(err){console.warn("Could not load "+name,err);}
+    }
+    readContent(isMill?"spices":"menu",data=>{
+      if(!Array.isArray(data.items)||!data.items.every(i=>i?.english && i.amharic && (isMill||Object.hasOwn(CATEGORY_LABELS,i.category))))return;
+      if(isMill){products=data.items.map(normalize);showProducts();}
+      else {MENU=data.items.map(normalize);renderMenu();}
+    });
+    readContent("site",data=>{
+      for(const key of siteKeys){
+        const entry=data[key.replace(".","_")];
+        if(!entry)continue;
+        for(const lang of ["am","en"]){
+          if(typeof entry[lang]!=="string")continue;
+          const temp=document.createElement("span");
+          temp.textContent=entry[lang];I18N[key][lang]=temp.innerHTML;
+        }
+      }
+      if(!isMill){
+        for(const [sel,path] of [[".hero img",data.banner],[".about__image img",data.story]]){
+          const img=document.querySelector(sel);
+          if(img&&imagePath(path)){img.onerror=()=>{img.onerror=null;img.src="images/enjera.png";};img.src=imagePath(path);}
+        }
+      }
+      applyLanguage(currentLang);
+    });
+  }
+  if(isMill){applyLanguage(currentLang);loadContent();return;}
+  let MENU = [
     // Fasting Food / የጾም ምግቦች
-   
-    { cat: "fasting", img: "A70-agelgil-full",
-      en: { name: "Agelgil, Full (Fasting)" },
-      am: { name: "ሙሉ የፆም አገልግል" } },
-    { cat: "fasting", img: "A69-agelgil-half",
-      en: { name: "Agelgil, Half (Fasting)" },
-      am: { name: "ግማሽ የፆም አገልግል" } },
+
+    { cat: "fasting", img: "A1-shiro",
+      en: { name: "Shiro", desc: "Split peas, garlic, white and black cumin, and korarima, simmered to order." },
+      am: { name: "ሽሮ", desc: "ክክ፣ ነጭ ሽንኩርት፣ ነጭና ጥቁር አዝሙድ እንዲሁም ኮሮሪማ በጥንቃቄ ተዘጋጅቶ የሚቀርብ።" } },
     { cat: "fasting", img: "A13-beyaynetu",
       en: { name: "Beyaynetu (Mixed Fasting Platter)" },
       am: { name: "ዓይነት" } },
@@ -387,9 +447,6 @@
     { cat: "fasting", img: "A4-hilbet",
       en: { name: "Hilbet (Spiced Bean Purée)" },
       am: { name: "ሕልበት" } },
-    { cat: "fasting", img: "A21-kinche-with-chechebsa",
-      en: { name: "Kinche with Chechebsa (Half & Half)" },
-      am: { name: "ቅንጬ፡በጨጨብሳ1/2 1/2" } },
     { cat: "fasting", img: "A3-kosta-tibs",
       en: { name: "Kosta Tibs (Sautéed Collard Stems)" },
       am: { name: "ቆስጣ ጥብስ" } },
@@ -417,55 +474,33 @@
     { cat: "fasting", img: "A2-saut-ed-collard-greens",
       en: { name: "Sautéed Collard Greens" },
       am: { name: "ጎመን" } },
-    { cat: "fasting", img: "A1-shiro",
-      en: { name: "Shiro", desc: "Split peas, garlic, white and black cumin, and korarima, simmered to order." },
-      am: { name: "ሽሮ", desc: "ክክ፣ ነጭ ሽንኩርት፣ ነጭና ጥቁር አዝሙድ እንዲሁም ኮሮሪማ በጥንቃቄ ተዘጋጅቶ የሚቀርብ።" } },
     { cat: "fasting", img: "A6-sunflower-crumble",
       en: { name: "Sunflower Crumble", desc: "Made from broad bean and fenugreek." },
-      am: { name: "ሱፍ ፍትፍት", desc: "ከባቄላ እና ከአብሽ የተዘጋጀ።" } },
+      am: { name: "ሱፍ ፍትፍት", desc: "ከሱፍ የተዘጋጀ።" } },
     { cat: "fasting", img: "A79-tihlo",
       en: { name: "Tihlo (Fasting)" },
       am: { name: "ጥሕሎ  የፆም" } },
     { cat: "fasting", img: "A9-tomato-salad",
       en: { name: "Tomato Salad" },
       am: { name: "ቲማቲም" } },
-    // Non-Fasting / የፍስክ ምግቦች
-    { cat: "nonfasting", img: "A72-agelgil-full",
-      en: { name: "Agelgil, Full (Non-Fasting)" },
-      am: { name: "ሙሉ የፍስክ አገልግል" } },
-    { cat: "nonfasting", img: "A71-agelgil-half",
-      en: { name: "Agelgil, Half (Non-Fasting)" },
-      am: { name: "ግማሽ የፍስክ አገልግል" } },
-    { cat: "nonfasting", img: "A125-agelgil-non-fasting",
-      en: { name: "Agelgil, Non-Fasting (Full Basket)" },
-      am: { name: "አገልግል የፍስክ" } },
-    { cat: "nonfasting", img: "A53-bozena-shiro",
-      en: { name: "Bozena Shiro" },
-      am: { name: "ቦዘና ሽሮ" } },
-    { cat: "nonfasting", img: "A60-bulla-with-kitfo",
-      en: { name: "Bulla with Kitfo" },
-      am: { name: "ቡላ በ ክትፎ" } },
-    { cat: "nonfasting", img: "A75-chikena-tibs",
-      en: { name: "Chikena Tibs" },
-      am: { name: "የጭቅና ጥብስ" } },
-    { cat: "nonfasting", img: "A55-collard-greens-with-meat",
-      en: { name: "Collard Greens with Meat" },
-      am: { name: "ጎመን በስጋ" } },
-    { cat: "nonfasting", img: "A62-dirkosh-firfir-with-dried-meat",
-      en: { name: "Dirkosh Firfir with Dried Meat" },
-      am: { name: "ድርቆሽ ፍርፍር በቋንጣ" } },
-    { cat: "nonfasting", img: "A63-dirkosh-with-meat",
-      en: { name: "Dirkosh with Meat" },
-      am: { name: "ድርቆሽ በስጋ" } },
-    { cat: "nonfasting", img: "A50-doro",
-      en: { name: "Doro (Chicken with Berbere)" },
-      am: { name: "ደሮ" } },
+    { cat: "fasting", img: "A70-agelgil-full",
+      en: { name: "Agelgil, Full (Fasting)" },
+      am: { name: "ሙሉ የፆም አገልግል" } },
+    { cat: "fasting", img: "A69-agelgil-half",
+      en: { name: "Agelgil, Half (Fasting)" },
+      am: { name: "ግማሽ የፆም አገልግል" } },
+    
+     // Non-Fasting / የፍስክ ምግቦች
+     
     { cat: "nonfasting", img: "A47-dry-lamb-tibs",
       en: { name: "Dry Lamb Tibs" },
       am: { name: "ደረቅ ጥብስ" } },
-    { cat: "nonfasting", img: "A59-dulet-kitfo",
-      en: { name: "Dulet Kitfo" },
-      am: { name: "ዱለት ክትፎ" } },
+    { cat: "nonfasting", img: "A75-chikena-tibs",
+      en: { name: "Chikena Tibs" },
+      am: { name: "የጭቅና ጥብስ" } },
+    { cat: "nonfasting", img: "A66-non-fasting-mahberawi",
+      en: { name: "Non-Fasting Mahberawi (Sharing Platter)" },
+      am: { name: "ፍስክ ማህበራዊ" } },
     { cat: "nonfasting", img: "A73-gored-gored",
       en: { name: "Gored Gored (Cubed Raw Beef)" },
       am: { name: "ጎረድ ጎረድ" } },
@@ -484,6 +519,33 @@
     { cat: "nonfasting", img: "A45-lamb-tibs-stir-fried",
       en: { name: "Lamb Tibs, Stir-Fried" },
       am: { name: "ጥብስ ተፈርሾ" } },
+    { cat: "nonfasting", img: "A50-doro",
+      en: { name: "Doro (Chicken with Berbere)" },
+      am: { name: "ደሮ" } },
+    { cat: "nonfasting", img: "A61-quanta-firfir",
+      en: { name: "Quanta Firfir (Dried Meat)" },
+      am: { name: "ቋንጣ ፍርፍር" } },
+    { cat: "nonfasting", img: "A55-collard-greens-with-meat",
+      en: { name: "Collard Greens with Meat" },
+      am: { name: "ጎመን በስጋ" } },
+    { cat: "nonfasting", img: "A76-special-rice-with-tibs",
+      en: { name: "Special Rice with Tibs" },
+      am: { name: "ስፔሻል ሩዝ በጥብስ" } },
+    { cat: "nonfasting", img: "A62-dirkosh-firfir-with-dried-meat",
+      en: { name: "Dirkosh Firfir with Dried Meat" },
+      am: { name: "ድርቆሽ ፍርፍር በቋንጣ" } },
+    { cat: "nonfasting", img: "A63-dirkosh-with-meat",
+      en: { name: "Dirkosh with Meat" },
+      am: { name: "ድርቆሽ በስጋ" } },
+    { cat: "nonfasting", img: "A53-bozena-shiro",
+      en: { name: "Bozena Shiro" },
+      am: { name: "ቦዘና ሽሮ" } },
+    { cat: "nonfasting", img: "A59-dulet-kitfo",
+      en: { name: "Dulet Kitfo" },
+      am: { name: "ዱለት ክትፎ" } },
+    { cat: "nonfasting", img: "A60-bulla-with-kitfo",
+      en: { name: "Bulla with Kitfo" },
+      am: { name: "ቡላ በ ክትፎ" } },
     { cat: "nonfasting", img: "A64-lentils-with-dried-meat",
       en: { name: "Lentils with Dried Meat" },
       am: { name: "ምስር በቋንጣ" } },
@@ -494,32 +556,23 @@
       en: { name: "Macaroni with Meat" },
       am: { name: "መኮረኒ በስጋ" } },
     { cat: "nonfasting", img: "A51-minchet-abish",
-      en: { name: "Minchet Abish (Spiced Minced Beef)" },
+      en: { name: "Minchet (Spiced Minced Beef)" },
       am: { name: "ምንቸት" } },
     { cat: "nonfasting", img: "A68-non-fasting-half-half",
       en: { name: "Non-Fasting Half & Half" },
       am: { name: "ግማሽ ግማሽ የፍስክ" } },
-    { cat: "nonfasting", img: "A66-non-fasting-mahberawi",
-      en: { name: "Non-Fasting Mahberawi (Sharing Platter)" },
-      am: { name: "ፍስክ ማህበራዊ" } },
     { cat: "nonfasting", img: "A57-pasta-with-meat",
       en: { name: "Pasta with Meat" },
       am: { name: "ፓስታ በስጋ" } },
     { cat: "nonfasting", img: "A56-potato-with-meat",
       en: { name: "Potato with Meat" },
       am: { name: "ድንች በስጋ" } },
-    { cat: "nonfasting", img: "A61-quanta-firfir",
-      en: { name: "Quanta Firfir (Dried Meat)" },
-      am: { name: "ቋንጣ ፍርፍር" } },
     { cat: "nonfasting", img: "A58-rice-with-meat",
       en: { name: "Rice with Meat" },
       am: { name: "ሩዝ በስጋ" } },
     { cat: "nonfasting", img: "A42-shiro-with-butter",
       en: { name: "Shiro with Butter" },
       am: { name: "ሽሮ በቅቤ" } },
-    { cat: "nonfasting", img: "A76-special-rice-with-tibs",
-      en: { name: "Special Rice with Tibs" },
-      am: { name: "ስፔሻል ሩዝ በጥብስ" } },
     { cat: "nonfasting", img: "A48-stir-fried-meat-firfir",
       en: { name: "Stir-Fried Meat Firfir" },
       am: { name: "ጥብስ ፍርፍር" } },
@@ -529,6 +582,15 @@
     { cat: "nonfasting", img: "A80-tihlo",
       en: { name: "Tihlo (Non-Fasting)" },
       am: { name: "ጥሕሎ የፍስክ" } },
+    { cat: "nonfasting", img: "A72-agelgil-full",
+      en: { name: "Agelgil, Full (Non-Fasting)" },
+      am: { name: "ሙሉ የፍስክ አገልግል" } },
+    { cat: "nonfasting", img: "A71-agelgil-half",
+      en: { name: "Agelgil, Half (Non-Fasting)" },
+      am: { name: "ግማሽ የፍስክ አገልግል" } },
+    { cat: "nonfasting", img: "A125-agelgil-non-fasting",
+      en: { name: "Agelgil, Non-Fasting (Full Basket)" },
+      am: { name: "አገልግል የፍስክ" } },
     // Breakfast / ቁርስ
     { cat: "breakfast", img: "A25-barley-porridge",
       en: { name: "Barley Porridge (Fasting)" },
@@ -536,6 +598,9 @@
     { cat: "breakfast", img: "A26-bulla-porridge",
       en: { name: "Bulla Porridge (Fasting)" },
       am: { name: "የቡላ ገንፎ የጾም" } },
+    { cat: "breakfast", img: "A21-kinche-with-chechebsa",
+      en: { name: "Kinche with Chechebsa (Half & Half)" },
+      am: { name: "ቅንጬ፡በጨጨብሳ1/2 1/2" } },
     { cat: "breakfast", img: "A33-chechebsa",
       en: { name: "Chechebsa (Fasting)" },
       am: { name: "ጨጨብሳ የየጾም" } },
@@ -597,146 +662,108 @@
       en: { name: "Tomato Salsa" },
       am: { name: "ቲማቲም ስልስ" } },
     // Hot Coffee / የቡና ነገሮች
-    { cat: "coffee", img: "A119-americano",
-      en: { name: "Americano" },
-      am: { name: "አመሪካኖ" } },
-    { cat: "coffee", img: "A120-cappuccino",
-      en: { name: "Cappuccino" },
-      am: { name: "ካፕችኖ" } },
-    { cat: "coffee", img: "A194-coffee-kerebot",
-      en: { name: "Coffee Kerebot (Ethiopian Blend)" },
-      am: { name: "ኮፊ ከረቦት" } },
-    { cat: "coffee", img: "A108-coffee-latte",
-      en: { name: "Coffee Latte" },
-      am: { name: "ቡና በወተት" } },
-    { cat: "coffee", img: "A189-cortado",
-      en: { name: "Cortado" },
-      am: { name: "ኮርታዶ" } },
-    { cat: "coffee", img: "A109-double-macchiato",
-      en: { name: "Double Macchiato" },
-      am: { name: "ዳብል ማክያቶ" } },
-    { cat: "coffee", img: "A107-espresso",
-      en: { name: "Espresso" },
-      am: { name: "እስፕሪሶ" } },
-    { cat: "coffee", img: "A106-fasting-macchiato",
-      en: { name: "Fasting Macchiato" },
-      am: { name: "የዖም ማኪያቶ" } },
-    { cat: "coffee", img: "A188-lungo",
-      en: { name: "Lungo" },
-      am: { name: "ሎንጎ" } },
-    { cat: "coffee", img: "A105-macchiato",
-      en: { name: "Macchiato" },
-      am: { name: "ማኪያቶ" } },
-    { cat: "coffee", img: "A111-machine-brewed-coffee",
-      en: { name: "Machine-Brewed Coffee" },
-      am: { name: "የማሽን ቡና" } },
-    { cat: "coffee", img: "A121-milk",
-      en: { name: "Milk" },
-      am: { name: "ወተት" } },
-    { cat: "coffee", img: "A191-mocha-macchiato",
-      en: { name: "Mocha Macchiato" },
-      am: { name: "ሞቻ ማክያቶ" } },
-    { cat: "coffee", img: "A193-piccolo",
-      en: { name: "Piccolo" },
-      am: { name: "ፒኮሎ" } },
-    { cat: "coffee", img: "A192-ristretto",
-      en: { name: "Ristretto" },
-      am: { name: "ሪስትሬቶ" } },
     { cat: "coffee", img: "A104-traditional-jebena-coffee",
       en: { name: "Traditional Jebena Coffee" },
       am: { name: "የጀበና ቡና" } },
-    // Hot Drinks / የሻይ ነገሮች
-    { cat: "tea", img: "A103-black-tea",
-      en: { name: "Black Tea" },
-      am: { name: "ሻይ" } },
-    { cat: "tea", img: "A196-chamomile-tea",
-      en: { name: "Chamomile Tea" },
-      am: { name: "ካሞሚል ሻይ" } },
-    { cat: "tea", img: "A112-double-tea",
-      en: { name: "Double Tea" },
-      am: { name: "ደብል ሻይ" } },
-    { cat: "tea", img: "A115-ginger-tea",
-      en: { name: "Ginger Tea" },
-      am: { name: "ዝንጅብል ሻይ" } },
-    { cat: "tea", img: "A116-ginger-tea-with-honey",
-      en: { name: "Ginger Tea with Honey" },
-      am: { name: "ዝንጅብል ሻይ በማር" } },
-    { cat: "tea", img: "A110-green-tea",
-      en: { name: "Green Tea" },
-      am: { name: "ግሪን ሻይ" } },
-    { cat: "tea", img: "A190-hot-chocolate",
+    { cat: "coffee", img: "A111-machine-brewed-coffee",
+      en: { name: "Machine-Brewed Coffee" },
+      am: { name: "የማሽን ቡና" } },
+    { cat: "coffee", img: "A105-macchiato",
+      en: { name: "Macchiato" },
+      am: { name: "ማኪያቶ" } },
+    { cat: "coffee", img: "A121-milk",
+      en: { name: "Milk" },
+      am: { name: "ወተት" } },
+    { cat: "coffee", img: "A108-coffee-latte",
+      en: { name: "Coffee Latte" },
+      am: { name: " ወተት በቡና" } },
+    { cat: "coffee", img: "A106-fasting-macchiato",
+      en: { name: "Fasting Macchiato" },
+      am: { name: "የዖም ማኪያቶ" } },
+    { cat: "coffee", img: "A109-double-macchiato",
+      en: { name: "Double Macchiato" },
+      am: { name: "ዳብል ማክያቶ" } },
+    { cat: "coffee", img: "A120-cappuccino",
+      en: { name: "Cappuccino" },
+      am: { name: "ካፕችኖ" } },
+    { cat: "coffee", img: "A119-americano",
+      en: { name: "Americano" },
+      am: { name: "አመሪካኖ" } },
+    { cat: "coffee", img: "A107-espresso",
+      en: { name: "Espresso" },
+      am: { name: "እስፕሪሶ" } },
+    { cat: "coffee", img: "A194-coffee-kerebot",
+      en: { name: "Coffee Kerebot (Ethiopian Blend)" },
+      am: { name: "ኮፊ ከረቦት" } },
+   { cat: "coffee", img: "A190-hot-chocolate",
       en: { name: "Hot Chocolate" },
       am: { name: "ሆት ቸኮሊት" } },
-    { cat: "tea", img: "A118-lemon-tea",
+       
+    // Hot Drinks / የሻይ ነገሮች
+    { cat: "coffee", img: "A103-black-tea",
+      en: { name: "Black Tea" },
+      am: { name: "ሻይ" } },
+    { cat: "coffee", img: "A196-chamomile-tea",
+      en: { name: "Chamomile Tea" },
+      am: { name: "ካሞሚል ሻይ" } },
+    { cat: "coffee", img: "A112-double-tea",
+      en: { name: "Double Tea" },
+      am: { name: "ደብል ሻይ" } },
+    { cat: "coffee", img: "A115-ginger-tea",
+      en: { name: "Ginger Tea" },
+      am: { name: "ዝንጅብል ሻይ" } },
+    { cat: "coffee", img: "A116-ginger-tea-with-honey",
+      en: { name: "Ginger Tea with Honey" },
+      am: { name: "ዝንጅብል ሻይ በማር" } },
+    { cat: "coffee", img: "A110-green-tea",
+      en: { name: "Green Tea" },
+      am: { name: "ግሪን ሻይ" } },
+   { cat: "coffee", img: "A118-lemon-tea",
       en: { name: "Lemon Tea" },
       am: { name: "ሎሚ ሻይ" } },
-    { cat: "tea", img: "A195-moringa-tea",
+    { cat: "coffee", img: "A195-moringa-tea",
       en: { name: "Moringa Tea" },
       am: { name: "ሞሪንጋ ሻይ" } },
-    { cat: "tea", img: "A113-special-tea",
+    { cat: "coffee", img: "A113-special-tea",
       en: { name: "Special Tea" },
       am: { name: "ስፔሻል ሻይ" } },
-    { cat: "tea", img: "A114-special-tea-with-alcohol",
+    { cat: "coffee", img: "A114-special-tea-with-alcohol",
       en: { name: "Special Tea with Alcohol" },
       am: { name: "ስፔሻል ሻይ በኣልኮል" } },
-    { cat: "tea", img: "A117-spris-tea",
+    { cat: "coffee", img: "A117-spris-tea",
       en: { name: "Spris Tea (Mixed Spice)" },
       am: { name: "ሻይ ስፕሪስ" } },
-    { cat: "tea", img: "A122-traditional-tea",
+    { cat: "coffee", img: "A122-traditional-tea",
       en: { name: "Traditional Tea" },
       am: { name: "ባህላዊ ሻይ" } },
     // Juice / ጭማቂ
-    { cat: "juice", img: "A197-azmera-mix-juice",
-      en: { name: "Azmera Mix Juice" },
-      am: { name: "አዝመራ ጁስ" } },
-    { cat: "juice", img: "A82-flax-juice",
+   { cat: "soft", img: "A82-flax-juice",
       en: { name: "Flax (Telba) Juice" },
       am: { name: "ተልባ ጁስ" } },
-    { cat: "juice", img: "A81-safflower-seed-juice",
+    { cat: "soft", img: "A81-safflower-seed-juice",
       en: { name: "Safflower Seed Juice" },
       am: { name: "ሱፍ ጁስ" } },
-    { cat: "juice", img: "A83-spris-juice",
+    { cat: "soft", img: "A83-spris-juice",
       en: { name: "Spris Juice (Layered Mixed Juice)" },
       am: { name: "ስፕሪስ ጁስ" } },
-    // Soft Drinks / ለስላሳ መጠጦች
-   { cat: "soft", img: "A87-malta",
-      en: { name: "Malta (Malt Drink)" },
-      am: { name: "ማልታ" } },
-    { cat: "soft", img: "A187-novida",
-      en: { name: "Novida (Soft Drink)" },
-      am: { name: "ኖቪዳ" } },
-    { cat: "soft", img: "A86-soft-drink",
-      en: { name: "Soft Drink" },
-      am: { name: "ለስላሳ" } },
-    { cat: "soft", img: "A85-water-1-liter",
-      en: { name: "Water, 1 Liter" },
-      am: { name: "1 ሊትር ውሃ" } },
-    { cat: "soft", img: "A84-water-half-liter",
-      en: { name: "Water, Half Liter" },
-      am: { name: "ግማሽ ውሃ" } },
+  
     // Iced Drinks / የበረዶ መጠጦች
-    { cat: "iced", img: "A185-iced-americano",
+    { cat: "soft", img: "A185-iced-americano",
       en: { name: "Iced Americano" },
       am: { name: "አይስ አመሪካኖ" } },
-    { cat: "iced", img: "A181-iced-coffee",
+    { cat: "soft", img: "A181-iced-coffee",
       en: { name: "Iced Coffee" },
       am: { name: "አይስ ኮፊ" } },
-    { cat: "iced", img: "A186-iced-dalgona",
-      en: { name: "Iced Dalgona" },
-      am: { name: "አይስ ዳሎኛ" } },
-    { cat: "iced", img: "A180-iced-latte",
+   { cat: "soft", img: "A180-iced-latte",
       en: { name: "Iced Latte" },
-      am: { name: "አይስ ላቴ-" } },
-    { cat: "iced", img: "A183-iced-lemon",
+      am: { name: "አይስ ላቴ" } },
+    { cat: "soft", img: "A183-iced-lemon",
       en: { name: "Iced Lemon" },
       am: { name: "አይስ ሌመን" } },
-    { cat: "iced", img: "A182-iced-mocha",
-      en: { name: "Iced Mocha" },
-      am: { name: "አይስ ሙቻ" } },
-    { cat: "iced", img: "A184-iced-tea",
+   { cat: "soft", img: "A184-iced-tea",
       en: { name: "Iced Tea" },
       am: { name: "አይስ ቲ" } },
-    // Wine & Beer / ወይን፟ቢራ
+    // Wine-Beer / ወይን፟ቢራ
     { cat: "extras", img: "habesha",
       en: { name: "Habesha Beer" },
       am: { name: "ሐበሻ ቢራ" } },
@@ -771,6 +798,16 @@
 
   let activeCategory = "all";
   let searchTerm = "";
+  const pageSize=12, previous=document.getElementById("previous"), next=document.getElementById("next"), range=document.getElementById("range");
+  let start=0;
+  function turnPage(step){
+    start+=step*pageSize;
+    renderMenu();
+    document.querySelector(".menu__controls").scrollIntoView({block:"start"});
+    if(document.activeElement.disabled) (step>0?previous:next).focus({preventScroll:true});
+  }
+  previous.onclick=()=>turnPage(-1);
+  next.onclick=()=>turnPage(1);
 
   function renderMenu() {
     const filtered = MENU.filter((item) => {
@@ -782,16 +819,15 @@
       return inCategory && inSearch;
     });
 
-    menuGrid.innerHTML = Object.entries(CATEGORY_LABELS).map(([key, label]) => {
-      const items = filtered.filter(item => item.cat === key);
-      if (!items.length) return "";
-      const rows = items.map(item => {
-        const { name, desc } = item[currentLang];
-        return `<li><span class="menu-card__name">${name}</span>
-          ${desc ? `<p class="menu-card__desc">${desc}</p>` : ""}</li>`;
-      }).join("");
-      return `<section class="menu-group"><h3>${label[currentLang]}</h3><ul>${rows}</ul></section>`;
-    }).join("");
+    if(start>=filtered.length || start<0)start=0;
+    const end=Math.min(start+pageSize,filtered.length);
+    drawCards(menuGrid,filtered.slice(start,end));
+    previous.disabled=start===0;
+    next.disabled=end>=filtered.length;
+    previous.setAttribute("aria-label",currentLang==="am"?"የቀድሞ ገጽ":"Previous page");
+    next.setAttribute("aria-label",currentLang==="am"?"ቀጣይ ገጽ":"Next page");
+    range.textContent=filtered.length ? (start+1)+"–"+end+" / "+filtered.length : "";
+    range.parentElement.hidden=filtered.length<=pageSize;
 
     menuEmpty.hidden = filtered.length !== 0;
   }
@@ -804,13 +840,13 @@
       });
       btn.classList.add("is-active");
       btn.setAttribute("aria-selected", "true");
-      activeCategory = btn.dataset.filter;
+      start=0; activeCategory = btn.dataset.filter;
       renderMenu();
     });
   });
 
   menuSearch.addEventListener("input", (e) => {
-    searchTerm = e.target.value.trim().toLowerCase();
+    start=0; searchTerm = e.target.value.trim().toLowerCase();
     renderMenu();
   });
 
@@ -928,7 +964,7 @@
 
   // Same number used for the WhatsApp contact card and floating button —
   // update this once and every WhatsApp touchpoint on the site stays in sync.
-  const RESTAURANT_WHATSAPP_NUMBER = "251XXXXXXXXX";
+  const RESTAURANT_WHATSAPP_NUMBER = "251968809170";
 
   const RESERVATION_LABELS = {
     en: { title: "New Table Reservation", name: "Name", phone: "Phone", date: "Date", time: "Time", guests: "Guests", notes: "Special Requests" },
@@ -1008,4 +1044,5 @@
      11. Initial language application (defaults to English, remembers choice)
   --------------------------------------------------------------------- */
   applyLanguage(currentLang);
+  loadContent();
 })();

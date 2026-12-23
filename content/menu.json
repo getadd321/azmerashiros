@@ -1,0 +1,964 @@
+{
+  "items": [
+    {
+      "category": "fasting",
+      "image": "images/menu/A1-shiro.jpg",
+      "english": "Shiro",
+      "amharic": "ሽሮ",
+      "description": "Split peas, garlic, white and black cumin, and korarima, simmered to order.",
+      "descriptionAm": "ክክ፣ ነጭ ሽንኩርት፣ ነጭና ጥቁር አዝሙድ እንዲሁም ኮሮሪማ በጥንቃቄ ተዘጋጅቶ የሚቀርብ።"
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A13-beyaynetu.jpg",
+      "english": "Beyaynetu (Mixed Fasting Platter)",
+      "amharic": "ዓይነት",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A12-chickpea-fish-stew.jpg",
+      "english": "Chickpea \"Fish\" Stew",
+      "amharic": "ሽንብራ አሳ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A14-dekeko.jpg",
+      "english": "Dekeko (Split Pea Stew)",
+      "amharic": "ደቀቆ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A10-dirkosh-firfir.jpg",
+      "english": "Dirkosh Firfir (Dried Injera)",
+      "amharic": "ድርቆሽ ፍርፍር",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A67-fasting-half-half.jpg",
+      "english": "Fasting Half & Half",
+      "amharic": "የጾም ሃፍ ሃፍ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A20-fasting-half-half-with-avocado.jpg",
+      "english": "Fasting Half & Half with Avocado",
+      "amharic": "ኣቮካዶ ከ ጾም ሃፍ ሃፍ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A11-fasting-injera-firfir.jpg",
+      "english": "Fasting Injera Firfir",
+      "amharic": "የጾም ፍርፍር",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A65-fasting-mahberawi.jpg",
+      "english": "Fasting Mahberawi (Sharing Platter)",
+      "amharic": "የጾም ማህበራዊ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A4-hilbet.jpg",
+      "english": "Hilbet (Spiced Bean Purée)",
+      "amharic": "ሕልበት",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A3-kosta-tibs.jpg",
+      "english": "Kosta Tibs (Sautéed Collard Stems)",
+      "amharic": "ቆስጣ ጥብስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A15-lentil.jpg",
+      "english": "Lentil",
+      "amharic": "ምስር",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A5-linseed-scramble.jpg",
+      "english": "Linseed Scramble",
+      "amharic": "ተልባ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A16-pasta.jpg",
+      "english": "Pasta",
+      "amharic": "ፓስታ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A19-potato-key-wot.jpg",
+      "english": "Potato Key Wot",
+      "amharic": "ድንች ወጥ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A17-rice.jpg",
+      "english": "Rice",
+      "amharic": "ሩዝ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A7-salad.jpg",
+      "english": "Salad",
+      "amharic": "ሰላጣ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A8-salad-with-avocado.jpg",
+      "english": "Salad with Avocado",
+      "amharic": "ሰላጣ በኣቮካዶ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A2-saut-ed-collard-greens.jpg",
+      "english": "Sautéed Collard Greens",
+      "amharic": "ጎመን",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A6-sunflower-crumble.jpg",
+      "english": "Sunflower Crumble",
+      "amharic": "ሱፍ ፍትፍት",
+      "description": "Made from broad bean and fenugreek.",
+      "descriptionAm": "ከሱፍ የተዘጋጀ።"
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A79-tihlo.jpg",
+      "english": "Tihlo (Fasting)",
+      "amharic": "ጥሕሎ  የፆም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A9-tomato-salad.jpg",
+      "english": "Tomato Salad",
+      "amharic": "ቲማቲም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A70-agelgil-full.jpg",
+      "english": "Agelgil, Full (Fasting)",
+      "amharic": "ሙሉ የፆም አገልግል",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "fasting",
+      "image": "images/menu/A69-agelgil-half.jpg",
+      "english": "Agelgil, Half (Fasting)",
+      "amharic": "ግማሽ የፆም አገልግል",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A47-dry-lamb-tibs.jpg",
+      "english": "Dry Lamb Tibs",
+      "amharic": "ደረቅ ጥብስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A75-chikena-tibs.jpg",
+      "english": "Chikena Tibs",
+      "amharic": "የጭቅና ጥብስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A66-non-fasting-mahberawi.jpg",
+      "english": "Non-Fasting Mahberawi (Sharing Platter)",
+      "amharic": "ፍስክ ማህበራዊ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A73-gored-gored.jpg",
+      "english": "Gored Gored (Cubed Raw Beef)",
+      "amharic": "ጎረድ ጎረድ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A52-kikil.jpg",
+      "english": "Kikil (Lamb Shank Stew)",
+      "amharic": "ቅቅል",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A74-kitfo.jpg",
+      "english": "Kitfo (Minced Beef, Spiced Butter)",
+      "amharic": "ክትፎ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A49-lamb-stew-with-ayib.jpg",
+      "english": "Lamb Stew with Ayib (Cottage Cheese)",
+      "amharic": "ቀይወጥ በአይብ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A44-lamb-tibs.jpg",
+      "english": "Lamb Tibs",
+      "amharic": "የበግ ጥብስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A45-lamb-tibs-stir-fried.jpg",
+      "english": "Lamb Tibs, Stir-Fried",
+      "amharic": "ጥብስ ተፈርሾ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A50-doro.jpg",
+      "english": "Doro (Chicken with Berbere)",
+      "amharic": "ደሮ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A61-quanta-firfir.jpg",
+      "english": "Quanta Firfir (Dried Meat)",
+      "amharic": "ቋንጣ ፍርፍር",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A55-collard-greens-with-meat.jpg",
+      "english": "Collard Greens with Meat",
+      "amharic": "ጎመን በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A76-special-rice-with-tibs.jpg",
+      "english": "Special Rice with Tibs",
+      "amharic": "ስፔሻል ሩዝ በጥብስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A62-dirkosh-firfir-with-dried-meat.jpg",
+      "english": "Dirkosh Firfir with Dried Meat",
+      "amharic": "ድርቆሽ ፍርፍር በቋንጣ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A63-dirkosh-with-meat.jpg",
+      "english": "Dirkosh with Meat",
+      "amharic": "ድርቆሽ በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A53-bozena-shiro.jpg",
+      "english": "Bozena Shiro",
+      "amharic": "ቦዘና ሽሮ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A59-dulet-kitfo.jpg",
+      "english": "Dulet Kitfo",
+      "amharic": "ዱለት ክትፎ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A60-bulla-with-kitfo.jpg",
+      "english": "Bulla with Kitfo",
+      "amharic": "ቡላ በ ክትፎ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A64-lentils-with-dried-meat.jpg",
+      "english": "Lentils with Dried Meat",
+      "amharic": "ምስር በቋንጣ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A54-lentils-with-meat.jpg",
+      "english": "Lentils with Meat",
+      "amharic": "ምስር በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A77-macaroni-with-meat.jpg",
+      "english": "Macaroni with Meat",
+      "amharic": "መኮረኒ በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A51-minchet-abish.jpg",
+      "english": "Minchet (Spiced Minced Beef)",
+      "amharic": "ምንቸት",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A68-non-fasting-half-half.jpg",
+      "english": "Non-Fasting Half & Half",
+      "amharic": "ግማሽ ግማሽ የፍስክ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A57-pasta-with-meat.jpg",
+      "english": "Pasta with Meat",
+      "amharic": "ፓስታ በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A56-potato-with-meat.jpg",
+      "english": "Potato with Meat",
+      "amharic": "ድንች በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A58-rice-with-meat.jpg",
+      "english": "Rice with Meat",
+      "amharic": "ሩዝ በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A42-shiro-with-butter.jpg",
+      "english": "Shiro with Butter",
+      "amharic": "ሽሮ በቅቤ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A48-stir-fried-meat-firfir.jpg",
+      "english": "Stir-Fried Meat Firfir",
+      "amharic": "ጥብስ ፍርፍር",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A46-tibs-wot.jpg",
+      "english": "Tibs Wot (Lamb Stew, Diced)",
+      "amharic": "ጥብስ ወጥ (የበግ)",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A80-tihlo.jpg",
+      "english": "Tihlo (Non-Fasting)",
+      "amharic": "ጥሕሎ የፍስክ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A72-agelgil-full.jpg",
+      "english": "Agelgil, Full (Non-Fasting)",
+      "amharic": "ሙሉ የፍስክ አገልግል",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A71-agelgil-half.jpg",
+      "english": "Agelgil, Half (Non-Fasting)",
+      "amharic": "ግማሽ የፍስክ አገልግል",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "nonfasting",
+      "image": "images/menu/A125-agelgil-non-fasting.jpg",
+      "english": "Agelgil, Non-Fasting (Full Basket)",
+      "amharic": "አገልግል የፍስክ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A25-barley-porridge.jpg",
+      "english": "Barley Porridge (Fasting)",
+      "amharic": "የገብስ ገንፎ የጾም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A26-bulla-porridge.jpg",
+      "english": "Bulla Porridge (Fasting)",
+      "amharic": "የቡላ ገንፎ የጾም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A21-kinche-with-chechebsa.jpg",
+      "english": "Kinche with Chechebsa (Half & Half)",
+      "amharic": "ቅንጬ፡በጨጨብሳ1/2 1/2",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A33-chechebsa.jpg",
+      "english": "Chechebsa (Fasting)",
+      "amharic": "ጨጨብሳ የየጾም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A34-chechebsa-with-egg-honey.jpg",
+      "english": "Chechebsa with Egg & Honey",
+      "amharic": "ጨጨብሳ የፍስክ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A40-dulet-with-lamb-tripe.jpg",
+      "english": "Dulet with Lamb Tripe",
+      "amharic": "ዱለት / ጨጓሯ የበግ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A38-egg-firfir.jpg",
+      "english": "Egg Firfir",
+      "amharic": "እንቁላል ፍርፍር",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A35-egg-sandwich.jpg",
+      "english": "Egg Sandwich",
+      "amharic": "እንቁላል ሳንዱች",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A22-fasting-bread-firfir.jpg",
+      "english": "Fasting Bread Firfir",
+      "amharic": "ዳቦ ፍርፍር የጾም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A31-fasting-breakfast-combo.jpg",
+      "english": "Fasting Breakfast Combo",
+      "amharic": "የጾም ቁርስ ኮምቦ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A27-fasting-bulla-porridge-special.jpg",
+      "english": "Fasting Bulla Porridge, Special",
+      "amharic": "የፍስክ ቡላ ገንፎ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A29-fasting-ful.jpg",
+      "english": "Fasting Ful",
+      "amharic": "ፉል የጾም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A23-fasting-kinche.jpg",
+      "english": "Fasting Kinche",
+      "amharic": "ቂንጬ የጾም",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A41-kintibab.jpg",
+      "english": "Kintibab",
+      "amharic": "ቅንጥብጣቢ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A18-macaroni.jpg",
+      "english": "Macaroni",
+      "amharic": "ሞኮሮኒ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A37-omelet.jpg",
+      "english": "Omelet",
+      "amharic": "ኦምሌት",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A39-scrambled-egg-with-meat.jpg",
+      "english": "Scrambled Egg with Meat",
+      "amharic": "እንቁላል በስጋ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A36-scrambled-egg-with-sauce.jpg",
+      "english": "Scrambled Egg with Sauce",
+      "amharic": "እንቁላል ስልስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A32-special-breakfast-combo.jpg",
+      "english": "Special Breakfast Combo",
+      "amharic": "እስፔሻል ኮምቦ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A30-special-ful.jpg",
+      "english": "Special Ful",
+      "amharic": "ፉል እስፔሻል",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A24-special-kinche.jpg",
+      "english": "Special Kinche",
+      "amharic": "እስፔሻል ቂንጬ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A28-special-porridge.jpg",
+      "english": "Special Porridge",
+      "amharic": "ስፔሻል ገንፎ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "breakfast",
+      "image": "images/menu/A43-tomato-salsa.jpg",
+      "english": "Tomato Salsa",
+      "amharic": "ቲማቲም ስልስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A104-traditional-jebena-coffee.jpg",
+      "english": "Traditional Jebena Coffee",
+      "amharic": "የጀበና ቡና",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A111-machine-brewed-coffee.jpg",
+      "english": "Machine-Brewed Coffee",
+      "amharic": "የማሽን ቡና",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A105-macchiato.jpg",
+      "english": "Macchiato",
+      "amharic": "ማኪያቶ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A121-milk.jpg",
+      "english": "Milk",
+      "amharic": "ወተት",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A108-coffee-latte.jpg",
+      "english": "Coffee Latte",
+      "amharic": " ወተት በቡና",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A106-fasting-macchiato.jpg",
+      "english": "Fasting Macchiato",
+      "amharic": "የዖም ማኪያቶ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A109-double-macchiato.jpg",
+      "english": "Double Macchiato",
+      "amharic": "ዳብል ማክያቶ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A120-cappuccino.jpg",
+      "english": "Cappuccino",
+      "amharic": "ካፕችኖ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A119-americano.jpg",
+      "english": "Americano",
+      "amharic": "አመሪካኖ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A107-espresso.jpg",
+      "english": "Espresso",
+      "amharic": "እስፕሪሶ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A194-coffee-kerebot.jpg",
+      "english": "Coffee Kerebot (Ethiopian Blend)",
+      "amharic": "ኮፊ ከረቦት",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A190-hot-chocolate.jpg",
+      "english": "Hot Chocolate",
+      "amharic": "ሆት ቸኮሊት",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A103-black-tea.jpg",
+      "english": "Black Tea",
+      "amharic": "ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A196-chamomile-tea.jpg",
+      "english": "Chamomile Tea",
+      "amharic": "ካሞሚል ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A112-double-tea.jpg",
+      "english": "Double Tea",
+      "amharic": "ደብል ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A115-ginger-tea.jpg",
+      "english": "Ginger Tea",
+      "amharic": "ዝንጅብል ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A116-ginger-tea-with-honey.jpg",
+      "english": "Ginger Tea with Honey",
+      "amharic": "ዝንጅብል ሻይ በማር",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A110-green-tea.jpg",
+      "english": "Green Tea",
+      "amharic": "ግሪን ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A118-lemon-tea.jpg",
+      "english": "Lemon Tea",
+      "amharic": "ሎሚ ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A195-moringa-tea.jpg",
+      "english": "Moringa Tea",
+      "amharic": "ሞሪንጋ ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A113-special-tea.jpg",
+      "english": "Special Tea",
+      "amharic": "ስፔሻል ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A114-special-tea-with-alcohol.jpg",
+      "english": "Special Tea with Alcohol",
+      "amharic": "ስፔሻል ሻይ በኣልኮል",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A117-spris-tea.jpg",
+      "english": "Spris Tea (Mixed Spice)",
+      "amharic": "ሻይ ስፕሪስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "coffee",
+      "image": "images/menu/A122-traditional-tea.jpg",
+      "english": "Traditional Tea",
+      "amharic": "ባህላዊ ሻይ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A82-flax-juice.jpg",
+      "english": "Flax (Telba) Juice",
+      "amharic": "ተልባ ጁስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A81-safflower-seed-juice.jpg",
+      "english": "Safflower Seed Juice",
+      "amharic": "ሱፍ ጁስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A83-spris-juice.jpg",
+      "english": "Spris Juice (Layered Mixed Juice)",
+      "amharic": "ስፕሪስ ጁስ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A185-iced-americano.jpg",
+      "english": "Iced Americano",
+      "amharic": "አይስ አመሪካኖ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A181-iced-coffee.jpg",
+      "english": "Iced Coffee",
+      "amharic": "አይስ ኮፊ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A180-iced-latte.jpg",
+      "english": "Iced Latte",
+      "amharic": "አይስ ላቴ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A183-iced-lemon.jpg",
+      "english": "Iced Lemon",
+      "amharic": "አይስ ሌመን",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "soft",
+      "image": "images/menu/A184-iced-tea.jpg",
+      "english": "Iced Tea",
+      "amharic": "አይስ ቲ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/habesha.jpg",
+      "english": "Habesha Beer",
+      "amharic": "ሐበሻ ቢራ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/StGorge.jpg",
+      "english": "Giorgis Beer",
+      "amharic": "ጊዮርጊስ ቢራ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/heineken.jpg",
+      "english": "Heineken Beer",
+      "amharic": "ሀይኒከን ቢራ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/A78-araki.jpg",
+      "english": "Araki (Local Spirit)",
+      "amharic": "አረቄ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/rift-cabernet.jpg",
+      "english": "Rift Valley Cabernet",
+      "amharic": "ሪፍትቫሊ ከባድ ወይን ",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/rift-cuvee.jpg",
+      "english": "Rift Valley Cuvée",
+      "amharic": "ሪፍትቫሊ ቀላል ወይን",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/acacia-red.jpg",
+      "english": "Acacia Dry Red",
+      "amharic": "አካቻ ቀይ ወይን",
+      "description": "",
+      "descriptionAm": ""
+    },
+    {
+      "category": "extras",
+      "image": "images/menu/axumit-wine.jpg",
+      "english": "Axumit",
+      "amharic": "አክሱማዊት ወይን",
+      "description": "",
+      "descriptionAm": ""
+    }
+  ]
+}

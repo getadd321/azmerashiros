@@ -1,0 +1,36 @@
+{
+  "banner": "images/enjera.png",
+  "story": "images/gallery/coffeemon.webp",
+  "hero_title": {
+    "en": "Azmera Shiro",
+    "am": "አዝመራ ሽሮ"
+  },
+  "hero_tagline": {
+    "en": "Slow-simmered shiro, soft injera and a table to share in Addis Ababa.",
+    "am": "በቀስታ የበሰለ ሽሮና ለስላሳ እንጀራ ከወዳጅ ዘመድ ጋር በአንድ ማዕድ።"
+  },
+  "about_title": {
+    "en": "A table set with tradition",
+    "am": "በደንብ የተዘጋጀ ማዕድ"
+  },
+  "about_lead": {
+    "en": "Azmera Shiro is a traditional Ethiopian restaurant specializing in delicious shiro, vegan and non-vegan foods, traditional dishes, and catering services for weddings, meetings, birthdays, and special events.",
+    "am": "አዝመራ ሽሮ ወግ እና ባህል የጠበቀ ልዩ ጣዕም ያላቸው የጾምና የፍስክ ምግቦች፤ እንዲሁም ለሰርግ፣ ለስብሰባ፣ ለልደት እና ለልዩ ዝግጅቶች ካተሪንግ ወይም የግብዣ አገልግሎትን የሚያቀርብ የኢትዮጵያ ምግብ ቤት ነው።"
+  },
+  "catering_title": {
+    "en": "Catering Services",
+    "am": "የግብዣ አገልግሎቶች"
+  },
+  "catering_lead": {
+    "en": "From an intimate family gathering to a 500-guest wedding, our catering team brings the Azmera Shiro buffet to you — full mesob service, coffee ceremony and all.",
+    "am": "ከትንሽ የቤተሰብ ስብሰባ እስከ የ500 እንግዳ ሰርግ ድረስ፣ የካተሪንግ (የግብዣ) ቡድናችን ሙሉ የቡፌ አገልግሎት እና የቡና ሥነ ሥርዓትን ወደ እርስዎ ያመጣል።"
+  },
+  "mill_intro": {
+    "en": "Take Azmera’s flavors home. Explore our packaged spices, shiro, dried meat and injera.",
+    "am": "የአዝመራን ጣዕም ወደ ቤትዎ ይዘው ይሂዱ። በጥቅል የምናቀርባቸውን ቅመማ ቅመሞች፣ ሽሮ፣ ቋንጣና እንጀራ ይመልከቱ።"
+  },
+  "mill_note": {
+    "en": "Ask us about pack sizes and availability before visiting.",
+    "am": "ከመምጣትዎ በፊት ስለ ጥቅሎቹ መጠንና ስለ ምርቶቹ መኖር ይጠይቁን።"
+  }
+}

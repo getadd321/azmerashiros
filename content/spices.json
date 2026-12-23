@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "image": "images/spice-mill/berbere.jpg",
+      "english": "Berbere · Red Pepper",
+      "amharic": "በርበሬ",
+      "description": "Add warmth and color to misir wot or a slow-cooked stew.",
+      "descriptionAm": "ለምስር ወጥና ለቀይ ወጥ ጣዕምና ቀለም ይሰጣል።"
+    },
+    {
+      "image": "images/spice-mill/shiro.jpg",
+      "english": "Shiro Powder",
+      "amharic": "ሽሮ",
+      "description": "Whisk into simmering water with sautéed onions for a smooth shiro wot.",
+      "descriptionAm": "ከተቁላላ ሽንኩርትና ከፈላ ውሃ ጋር በማማሰል ለስላሳ ሽሮ ወጥ ያዘጋጁ።"
+    },
+    {
+      "image": "images/spice-mill/quanta.jpg",
+      "english": "Dried Meat · Quanta",
+      "amharic": "ቋንጣ",
+      "description": "Cook with berbere and torn injera for quanta firfir.",
+      "descriptionAm": "ከበርበሬና ከተቆራረጠ እንጀራ ጋር በማብሰል የቋንጣ ፍርፍር ያዘጋጁ።"
+    },
+    {
+      "image": "images/spice-mill/injera.jpg",
+      "english": "Injera",
+      "amharic": "እንጀራ",
+      "description": "Serve with shiro and vegetables or tear into pieces for firfir.",
+      "descriptionAm": "ከሽሮና ከአትክልት ጋር ያቅርቡ ወይም ለፍርፍር ይጠቀሙበት።"
+    },
+    {
+      "image": "images/spice-mill/turmeric.jpg",
+      "english": "Turmeric",
+      "amharic": "እርድ",
+      "description": "Give alicha wot its golden color and mild, earthy flavor.",
+      "descriptionAm": "ለአልጫ ወጥ ወርቃማ ቀለምና ለስላሳ ጣዕም ይሰጣል።"
+    }
+  ]
+}

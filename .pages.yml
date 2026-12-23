@@ -1,0 +1,295 @@
+{
+  "media": {
+    "input": "images",
+    "output": "images"
+  },
+  "content": [
+    {
+      "name": "menu",
+      "label": "Restaurant menu",
+      "type": "file",
+      "path": "content/menu.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Restaurant menu",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{english} / {amharic}"
+            }
+          },
+          "fields": [
+            {
+              "name": "english",
+              "label": "English name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "amharic",
+              "label": "Amharic name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "category",
+              "label": "Category",
+              "type": "select",
+              "required": true,
+              "options": {
+                "values": [
+                  {
+                    "value": "fasting",
+                    "label": "Fasting Food"
+                  },
+                  {
+                    "value": "nonfasting",
+                    "label": "Non-Fasting"
+                  },
+                  {
+                    "value": "breakfast",
+                    "label": "Breakfast"
+                  },
+                  {
+                    "value": "coffee",
+                    "label": "Hot Drinks"
+                  },
+                  {
+                    "value": "soft",
+                    "label": "Cold Drinks"
+                  },
+                  {
+                    "value": "extras",
+                    "label": "Wine/Beer"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "image",
+              "label": "Product photo",
+              "type": "image"
+            },
+            {
+              "name": "description",
+              "label": "English description",
+              "type": "text"
+            },
+            {
+              "name": "descriptionAm",
+              "label": "Amharic description",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spices",
+      "label": "Spice Mill",
+      "type": "file",
+      "path": "content/spices.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Spice Mill",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{english} / {amharic}"
+            }
+          },
+          "fields": [
+            {
+              "name": "english",
+              "label": "English name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "amharic",
+              "label": "Amharic name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "image",
+              "label": "Product photo",
+              "type": "image"
+            },
+            {
+              "name": "description",
+              "label": "English description",
+              "type": "text"
+            },
+            {
+              "name": "descriptionAm",
+              "label": "Amharic description",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "site",
+      "label": "Website text and photos",
+      "type": "file",
+      "path": "content/site.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "banner",
+          "label": "Restaurant banner",
+          "type": "image"
+        },
+        {
+          "name": "story",
+          "label": "About photo",
+          "type": "image"
+        },
+        {
+          "name": "hero_title",
+          "label": "hero / title",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "hero_tagline",
+          "label": "hero / tagline",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "about_title",
+          "label": "about / title",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "about_lead",
+          "label": "about / lead",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "catering_title",
+          "label": "catering / title",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "catering_lead",
+          "label": "catering / lead",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "mill_intro",
+          "label": "mill / intro",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "mill_note",
+          "label": "mill / note",
+          "type": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text"
+            },
+            {
+              "name": "am",
+              "label": "Amharic",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
