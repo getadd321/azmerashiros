@@ -80,6 +80,10 @@
      5. i18n — English / Amharic dictionary
   --------------------------------------------------------------------- */
   const I18N = {
+    "hours.time": {"en": "Bole · Open 24/7", "am": "ቦሌ · በየቀኑ 24 ሰዓት ክፍት ነው"},
+    "hours.days": {"en": "Hayahulet · 7 AM – 10 PM daily", "am": "ሃያሁለት · በየቀኑ ከጠዋቱ 1 ሰዓት እስከ ማታ 4 ሰዓት"},
+    "open.all": {"en": "Open 24/7", "am": "በየቀኑ 24 ሰዓት ክፍት ነው"},
+    "open.day": {"en": "7 AM – 10 PM daily", "am": "በየቀኑ ከጠዋቱ 1 ሰዓት እስከ ማታ 4 ሰዓት"},
     "visit.branches": {en:"Bole & Hayahulet",am:"ቦሌ እና ሃያ ሁለት"},
     "a11y.skip": { en: "Skip to main content", am: "ወደ ዋናው ይዘት ዝለል" },
 
@@ -206,7 +210,6 @@
       am: "መቼ እንደሚመጡ እና ለስንት ሰው ይንገሩን — ጠረጴዛዎ ዝግጁ ይሆናል። ከ15 በላይ ለሆኑ እንግዶች እባክዎ በቀጥታ ይደውሉልን።"
     },
     "reserve.hoursLabel": { en: "Hours", am: "ሰዓታት" },
-    "reserve.hoursValue": { en: "Monday – Sunday, 7:00 AM – 10:00 PM", am: "ሰኞ – እሁድ፣ 1:00 ጠዋት – 4:00 ማታ" },
     "reserve.phoneLabel": { en: "Bole Atlas", am: "ቦሌ አትላስ" },
     "reserve.phoneLabel1": { en: "Haya Hulet", am: "ሃያ ሁለት" },
     "reserve.whatsappNote": { en: "Tapping the button below opens WhatsApp with your details filled in — just hit send to reach us.", am: "ከታች ያለውን በተን ሲነኩ ዝርዝርዎ የተሞላበት ዋትስአፕ ይከፈታል — ለመላክ ብቻ ይጫኑ።" },
@@ -247,8 +250,6 @@
     "contact.tiktok": { en: "TikTok", am: "ቲክቶክ" },
 
     "hours.eyebrow": { en: "Open Every Day", am: "በየቀኑ ክፍት ነው" },
-    "hours.time": { en: "7:00 AM – 10:00 PM", am: "1:00 ጠዋት – 4:00 ማታ"},
-    "hours.days": { en: "Monday through Sunday", am: "ከሰኞ እስከ እሁድ" },
 
     "reviews.eyebrow": { en: "What Guests Say", am: "እንግዶቻችን ምን ይላሉ" },
     "reviews.title": { en: "Customer Reviews", am: "የደንበኞች አስተያየት" },
@@ -274,8 +275,6 @@
     "footer.tagline": { en: "Authentic Ethiopian flavors, served fresh every day, in Bole & 22, Addis Ababa.", am: "ትክክለኛ የኢትዮጵያ ጣዕም፣ በየቀኑ ትኩስ ሆኖ በቦሌና በሃያሁለት ይቀርባል።" },
     "footer.quickLinks": { en: "Quick Links", am: "ፈጣን አገናኞች" },
     "footer.hours": { en: "Hours", am: "ሰዓታት" },
-    "footer.hoursValue1": { en: "Monday – Sunday", am: "ሰኞ – እሁድ" },
-    "footer.hoursValue2": { en: "7:00 AM – 10:00 PM", am: "1:00 ጠዋት – 4:00 ማታ" },
     "footer.copyright": { en: "© 2026 Azmera Shiro. All Rights Reserved.", am: "© 2026 አዝመራ ሽሮ። መብቱ በህግ የተጠበቀ ነው።" },
   };
 

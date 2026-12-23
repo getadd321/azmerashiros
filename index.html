@@ -25,42 +25,80 @@
 
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "@id": "https://www.azmerashiros.com/#restaurant",
-  "name": "Azmera Shiro",
-  "url": "https://www.azmerashiros.com/",
-  "image": "https://www.azmerashiros.com/images/logo.png",
-  "description": "Azmera Shiro is an Ethiopian restaurant in Addis Ababa serving traditional Ethiopian cuisine and shiro.",
-  "servesCuisine": [
-    "Ethiopian",
-    "African"
-  ],
-  "telephone": "+251968809170",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Bole Atlas and Haya Hulet",
-    "addressLocality": "Addis Ababa",
-    "addressCountry": "ET"
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://www.azmerashiros.com/#restaurant-bole",
+    "name": "Azmera Shiro — Bole Atlas",
+    "url": "https://www.azmerashiros.com/",
+    "image": "https://www.azmerashiros.com/images/logo.png",
+    "description": "Azmera Shiro is an Ethiopian restaurant in Addis Ababa serving traditional Ethiopian cuisine and shiro.",
+    "servesCuisine": [
+      "Ethiopian",
+      "African"
+    ],
+    "telephone": "+251968809170",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bole Atlas",
+      "addressLocality": "Addis Ababa",
+      "addressCountry": "ET"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ]
   },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "7:00",
-      "closes": "22:00"
-    }
-  ]
-}
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://www.azmerashiros.com/#restaurant-hayahulet",
+    "name": "Azmera Shiro — Hayahulet",
+    "url": "https://www.azmerashiros.com/",
+    "image": "https://www.azmerashiros.com/images/logo.png",
+    "description": "Azmera Shiro is an Ethiopian restaurant in Addis Ababa serving traditional Ethiopian cuisine and shiro.",
+    "servesCuisine": [
+      "Ethiopian",
+      "African"
+    ],
+    "telephone": "+251968809170",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hayahulet",
+      "addressLocality": "Addis Ababa",
+      "addressCountry": "ET"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "07:00",
+        "closes": "22:00"
+      }
+    ]
+  }
+]
 </script>
 </head>
 <body>
@@ -133,7 +171,7 @@
     </section>
   <div class="visit-strip">
     <a href="#location"><span data-i18n="visit.branches">Bole &amp; Hayahulet</span> ↗</a>
-    <span><span data-i18n="hours.eyebrow">Open Every Day</span> · <span data-i18n="hours.time">7 AM – 10 PM</span></span>
+    <span class="branch-times"><span data-i18n="hours.time">Bole · Open 24/7</span><br><span data-i18n="hours.days">Hayahulet · 7 AM – 10 PM daily</span></span>
     <a href="tel:+251968809170">+251 96 880 9170</a>
   </div>
 
@@ -269,7 +307,7 @@
         <h2 data-i18n="reserve.title">Reserve Your Seat at the Mesob</h2>
         <p data-i18n="reserve.desc">Tell us when you're coming and how many are joining &mdash; we'll have your table ready. For groups over 15, please call us directly so we can prepare properly.</p>
         <ul class="reserve__facts">
-          <li><strong data-i18n="reserve.hoursLabel">Hours</strong><span data-i18n="reserve.hoursValue">Monday &ndash; Sunday, 7:00 AM &ndash; 10:00 PM</span></li>
+          <li><strong data-i18n="reserve.hoursLabel">Hours</strong><span><span data-i18n="hours.time">Bole · Open 24/7</span><br><span data-i18n="hours.days">Hayahulet · 7 AM – 10 PM daily</span></span></li>
            <li><strong data-i18n="reserve.phoneLabel">Phone</strong><span>+251 96 880 9170</span></li>
            <li><strong data-i18n="reserve.phoneLabel1">Phone</strong><span>+251 97 376 0257</span></li>
         </ul>
@@ -369,6 +407,7 @@
           </div>
           <div class="location-card__body">
             <h3 data-i18n="location.branch1.name">Azmera Shiro — Bole</h3>
+            <p class="branch-hours" data-i18n="open.all">Open 24/7</p>
             <p class="location-card__address">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               <span data-i18n="location.branch1.address">Bole, Addis Ababa, Ethiopia</span>
@@ -393,6 +432,7 @@
           </div>
           <div class="location-card__body">
             <h3 data-i18n="location.branch2.name">Azmera — Hayahulet</h3>
+            <p class="branch-hours" data-i18n="open.day">7 AM – 10 PM daily</p>
             <p class="location-card__address">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               <span data-i18n="location.branch2.address">Hayahulet (22), Addis Ababa, Ethiopia</span>
@@ -463,8 +503,8 @@
       </div>
       <div>
         <p class="eyebrow eyebrow--light" data-i18n="hours.eyebrow">Open Every Day</p>
-        <h2 class="hours__time" data-i18n="hours.time">7:00 AM &ndash; 10:00 PM</h2>
-        <p class="hours__days" data-i18n="hours.days">Monday through Sunday</p>
+        <h2 class="hours__time" data-i18n="hours.time">Bole · Open 24/7</h2>
+        <p class="hours__days" data-i18n="hours.days">Hayahulet · 7 AM – 10 PM daily</p>
       </div>
     </div>
   </section>
@@ -578,7 +618,7 @@
 
     <div class="footer__hours">
       <h3 data-i18n="footer.hours">Hours</h3>
-      <p><span data-i18n="footer.hoursValue1">Monday &ndash; Sunday</span><br><span data-i18n="footer.hoursValue2">7:00 AM &ndash; 10:00 PM</span></p>
+      <p><span data-i18n="hours.time">Bole · Open 24/7</span><br><span data-i18n="hours.days">Hayahulet · 7 AM – 10 PM daily</span></p>
       <p data-i18n="location.address">Bole &amp; Hayahulet, Addis Ababa, Ethiopia</p>
     </div>
   </div>
