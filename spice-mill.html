@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<meta name="google" content="notranslate">
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Mill | ባልትናችን · Azmera Shiro</title>
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="images/logo.png">
+
+<!-- Preconnect for performance -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Noto+Serif+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="mill">
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+<!-- ============ WEAVE DIVIDER (reused signature pattern) ============ -->
+<template id="weave-template">
+  <svg class="weave" viewBox="0 0 240 20" preserveAspectRatio="none" aria-hidden="true">
+    <polyline points="0,20 20,0 40,20 60,0 80,20 100,0 120,20 140,0 160,20 180,0 200,20 220,0 240,20" />
+  </svg>
+</template>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap">
+    <a href="index.html#home" class="brand">
+      <img src="images/logo.png" alt="Azmera Shiro logo" class="brand__logo">
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+        <li><a href="index.html#menu" data-i18n="nav.menu">Menu</a></li>
+        <li><a href="index.html#catering" data-i18n="nav.catering">Catering</a></li>
+        <li><a href="index.html#reserve" data-i18n="nav.reserve">Reserve</a></li>
+        <li><a href="index.html#gallery" data-i18n="nav.gallery">Gallery</a></li>
+        <li><a href="index.html#location" data-i18n="nav.location">Location</a></li>
+        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a class="mill-tab" aria-current="page" href="spice-mill.html" data-i18n="nav.mill">ባልትናችን</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Language / ቋንቋ">
+        <button class="lang-btn" id="langEn" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn is-active" id="langAm" data-lang="am" aria-pressed="true">አማ</button>
+      </div>
+      <a href="index.html#reserve" class="btn btn--gold nav-cta" data-i18n="nav.reserveCta">Reserve a Table</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<div class="mill-hero"><div data-weave></div><h1 data-i18n="nav.mill">ባልትናችን</h1><p data-i18n="mill.intro">የአዝመራን ጣዕም ወደ ቤትዎ ይዘው ይሂዱ። በጥቅል የምናቀርባቸውን ቅመማ ቅመሞች፣ ሽሮ፣ ቋንጣና እንጀራ ይመልከቱ።</p></div>
+<div class="mill-list"><article style="--tone:#a33319"><img class="mill-photo" alt="" hidden data-product="berbere"><h2 data-i18n="mill.name0">በርበሬ</h2><p data-i18n="mill.desc0">ለምስር ወጥና ለቀይ ወጥ ጣዕምና ቀለም ይሰጣል።</p></article>
+<article style="--tone:#c47630"><img class="mill-photo" alt="" hidden data-product="shiro"><h2 data-i18n="mill.name1">ሽሮ</h2><p data-i18n="mill.desc1">ከተቁላላ ሽንኩርትና ከፈላ ውሃ ጋር በማማሰል ለስላሳ ሽሮ ወጥ ያዘጋጁ።</p></article>
+<article style="--tone:#683324"><img class="mill-photo" alt="" hidden data-product="quanta"><h2 data-i18n="mill.name2">ቋንጣ</h2><p data-i18n="mill.desc2">ከበርበሬና ከተቆራረጠ እንጀራ ጋር በማብሰል የቋንጣ ፍርፍር ያዘጋጁ።</p></article>
+<article style="--tone:#b19277"><img class="mill-photo" alt="" hidden data-product="injera"><h2 data-i18n="mill.name3">እንጀራ</h2><p data-i18n="mill.desc3">ከሽሮና ከአትክልት ጋር ያቅርቡ ወይም ለፍርፍር ይጠቀሙበት።</p></article>
+<article style="--tone:#e59b12"><img class="mill-photo" alt="" hidden data-product="turmeric"><h2 data-i18n="mill.name4">እርድ</h2><p data-i18n="mill.desc4">ለአልጫ ወጥ ወርቃማ ቀለምና ለስላሳ ጣዕም ይሰጣል።</p></article>
+</div>
+<div class="mill-contact"><p data-i18n="mill.note">ከመምጣትዎ በፊት ስለ ጥቅሎቹ መጠንና ስለ ምርቶቹ መኖር ይጠይቁን።</p><a class="btn btn--gold" href="index.html#contact" data-i18n="nav.contact">Contact</a></div>
+</main><script src="script.js" defer></script></body></html>

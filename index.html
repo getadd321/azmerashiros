@@ -24,45 +24,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Noto+Serif+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "@id": "https://www.azmerashiros.com/#restaurant",
-  "name": "Azmera Shiro",
-  "url": "https://www.azmerashiros.com/",
-  "image": "https://www.azmerashiros.com/images/logo.png",
-  "description": "Azmera Shiro is an Ethiopian restaurant in Addis Ababa serving traditional Ethiopian cuisine and shiro.",
-  "servesCuisine": [
-    "Ethiopian",
-    "African"
-  ],
-  "telephone": "+251968809170",
-  "priceRange": "600 - 1800 ETB",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Bole Atlas and Haya Hulet",
-    "addressLocality": "Addis Ababa",
-    "addressCountry": "ET"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "7:00",
-      "closes": "22:00"
-    }
-  ]
-}
-</script>
 </head>
 <body>
 
@@ -101,6 +62,7 @@
         <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
         <li><a href="#location" data-i18n="nav.location">Location</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a class="mill-tab" href="spice-mill.html" data-i18n="nav.mill">ባልትናችን</a></li>
       </ul>
     </nav>
 
@@ -198,16 +160,16 @@
         </div>
 
         <div class="menu__categories" id="menuCategories" role="tablist" aria-label="Menu categories">
-          <!--<button class="chip is-active" data-filter="all" data-i18n="menu.catAll" role="tab" aria-selected="true">All</button> -->
-          <button class="chip" data-filter="fasting" data-i18n="menu.catFasting" role="tab" aria-selected="ture">Fasting</button>
-          <button class="chip" data-filter="nonfasting" data-i18n="menu.catNonfasting" role="tab" aria-selected="false">Non-fasting</button>
+          <button class="chip is-active" data-filter="all" data-i18n="menu.catAll" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-filter="fasting" data-i18n="menu.catFasting" role="tab" aria-selected="false">Vegan</button>
+          <button class="chip" data-filter="nonfasting" data-i18n="menu.catNonfasting" role="tab" aria-selected="false">Non-vegan</button>
           <button class="chip" data-filter="breakfast" data-i18n="menu.catBreakfast" role="tab" aria-selected="false">Breakfast</button>
-          <button class="chip" data-filter="coffee" data-i18n="menu.catCoffee" role="tab" aria-selected="false">Hot Drinks</button> 
-          <!--<button class="chip" data-filter="tea" data-i18n="menu.catTea" role="tab" aria-selected="false">Hot Drinks</button>-->
-          <!--<button class="chip" data-filter="juice" data-i18n="menu.catJuice" role="tab" aria-selected="false">Juice</button>-->
-          <button class="chip" data-filter="soft" data-i18n="menu.catSoft" role="tab" aria-selected="false">Cold Drinks</button>
-          <!--<button class="chip" data-filter="iced" data-i18n="menu.catIced" role="tab" aria-selected="false">Ice Tea-Coffee</button>-->
-          <button class="chip" data-filter="extras" data-i18n="menu.catExtras" role="tab" aria-selected="false">Wine or Beer</button>
+          <button class="chip" data-filter="coffee" data-i18n="menu.catCoffee" role="tab" aria-selected="false">Coffee & Milk</button>
+          <button class="chip" data-filter="tea" data-i18n="menu.catTea" role="tab" aria-selected="false">Hot Drinks</button>
+          <button class="chip" data-filter="juice" data-i18n="menu.catJuice" role="tab" aria-selected="false">Juice</button>
+          <button class="chip" data-filter="soft" data-i18n="menu.catSoft" role="tab" aria-selected="false">Soft Drinks</button>
+          <button class="chip" data-filter="iced" data-i18n="menu.catIced" role="tab" aria-selected="false">Iced Drinks</button>
+          <button class="chip" data-filter="extras" data-i18n="menu.catExtras" role="tab" aria-selected="false">Wine & Beer</button>
         </div>
       </div>
 
@@ -276,8 +238,7 @@
         <p data-i18n="reserve.desc">Tell us when you're coming and how many are joining &mdash; we'll have your table ready. For groups over 15, please call us directly so we can prepare properly.</p>
         <ul class="reserve__facts">
           <li><strong data-i18n="reserve.hoursLabel">Hours</strong><span data-i18n="reserve.hoursValue">Monday &ndash; Sunday, 7:00 AM &ndash; 10:00 PM</span></li>
-           <li><strong data-i18n="reserve.phoneLabel">Phone</strong><span>+251 96 880 9170</span></li>
-           <li><strong data-i18n="reserve.phoneLabel1">Phone</strong><span>+251 97 376 0257</span></li>
+          <li><strong data-i18n="reserve.phoneLabel">Phone</strong><span>+251 97 376 0257</span></li>
         </ul>
       </div>
 
@@ -382,7 +343,7 @@
           <div class="location-card__map">
             <iframe
               title="Azmera Shiro — Branch 1 map"
-              src="https://www.google.com/maps?q=Azmera+Shiro+No+5+ATLAS+Addis+Ababa&output=embed"
+              src="https://www.google.com/maps?q=8.999737,38.784345&output=embed"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
               allowfullscreen>
@@ -395,8 +356,8 @@
               <span data-i18n="location.branch1.address">Bole, Addis Ababa, Ethiopia</span>
             </p>
             <div class="location-card__actions">
-              <a class="btn btn--red" href="https://maps.app.goo.gl/XzynLr3PRqA7iR1T6" target="_blank" rel="noopener" data-i18n="location.openMaps">Open in Google Maps</a>
-              <a class="btn btn--outline" href="https://www.google.com/maps/dir/?api=1&destination=8.9994771,38.7838512" target="_blank" rel="noopener" data-i18n="location.getDirections">Get Directions</a>
+              <a class="btn btn--red" href="https://maps.app.goo.gl/rF4t6ghNkCKhR4kR6" target="_blank" rel="noopener" data-i18n="location.openMaps">Open in Google Maps</a>
+              <a class="btn btn--outline" href="https://www.google.com/maps/dir/?api=1&destination=8.999737,38.784345" target="_blank" rel="noopener" data-i18n="location.getDirections">Get Directions</a>
             </div>
           </div>
         </article>
@@ -406,7 +367,7 @@
           <div class="location-card__map">
             <iframe
               title="Azmera Shiro — Hayahulet map"
-              src="https://www.google.com/maps?q=Azmera+Shiro+No+1+HAYAHULET+Addis+Ababa&output=embed"
+              src="https://www.google.com/maps?q=9.007573,38.784470&output=embed"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
               allowfullscreen>
@@ -419,8 +380,8 @@
               <span data-i18n="location.branch2.address">Hayahulet (22), Addis Ababa, Ethiopia</span>
             </p>
             <div class="location-card__actions">
-              <a class="btn btn--red" href="https://maps.app.goo.gl/WA5Bv1jVGTTVAqp39" target="_blank" rel="noopener" data-i18n="location.openMaps">Open in Google Maps</a>
-              <a class="btn btn--outline" href="https://www.google.com/maps/dir/?api=1&destination=9.007398,38.7844055" target="_blank" rel="noopener" data-i18n="location.getDirections">Get Directions</a>
+              <a class="btn btn--red" href="https://maps.app.goo.gl/Nk6pxKqF3uUM82bG8" target="_blank" rel="noopener" data-i18n="location.openMaps">Open in Google Maps</a>
+              <a class="btn btn--outline" href="https://www.google.com/maps/dir/?api=1&destination=9.007573,38.784470" target="_blank" rel="noopener" data-i18n="location.getDirections">Get Directions</a>
             </div>
           </div>
         </article>
@@ -437,12 +398,12 @@
       <h2 class="section-title section-title--center" data-i18n="contact.title">Contact Us</h2>
 
       <div class="contact__grid">
-        <a class="contact__card reveal" href="tel:+251968809170">
+        <a class="contact__card reveal" href="tel:+251XXXXXXXXX">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/></svg>
           <span data-i18n="contact.phone">Phone</span>
-          <strong>+251 96 880 9170</strong>
+          <strong>+251 XX XXX XXXX</strong>
         </a>
-        <a class="contact__card reveal" href="https://wa.me/251968809170" target="_blank" rel="noopener">
+        <a class="contact__card reveal" href="https://wa.me/251XXXXXXXXX" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8.2 19L3 21Z"/><path d="M8.5 9.5c0 3.5 2.5 6 6 6l1.3-2.1-2.6-1.2-1 1a5.2 5.2 0 0 1-2.4-2.4l1-1-1.2-2.6L8.5 8"/></svg>
           <span data-i18n="contact.whatsapp">WhatsApp</span>
           <strong data-i18n="contact.whatsappCta">Chat with us</strong>
@@ -452,22 +413,22 @@
           <span data-i18n="contact.telegram">Telegram</span>
           <strong>@azmerashiro</strong>
         </a>
-        <a class="contact__card reveal" href="mailto:azmerashiro@gmail.com">
+        <a class="contact__card reveal" href="mailto:hello@azmerashiro.com">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
           <span data-i18n="contact.email">Email</span>
-          <strong>azmerashiro@gmail.com</strong>
+          <strong>hello@azmerashiro.com</strong>
         </a>
         <a class="contact__card reveal" href="https://facebook.com/azmerashiro" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
           <span data-i18n="contact.facebook">Facebook</span>
           <strong>/azmerashiro</strong>
         </a>
-        <a class="contact__card reveal" href="https://instagram.com/azmerashiroandcatering" target="_blank" rel="noopener">
+        <a class="contact__card reveal" href="https://instagram.com/azmerashiro" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
           <span data-i18n="contact.instagram">Instagram</span>
           <strong>@azmerashiro</strong>
         </a>
-        <a class="contact__card reveal" href="https://tiktok.com/@azmerashiroandcatering" target="_blank" rel="noopener">
+        <a class="contact__card reveal" href="https://tiktok.com/@azmerashiro" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3v9.5a3.5 3.5 0 1 1-3-3.46V6a6 6 0 0 0 6 6"/></svg>
           <span data-i18n="contact.tiktok">TikTok</span>
           <strong>@azmerashiro</strong>
@@ -576,12 +537,11 @@
   <div class="container footer__grid">
     <div class="footer__brand">
       <img src="images/logo.png" alt="Azmera Shiro logo" class="footer__logo">
-      <a href="https://www.azmerashiros.com/">www.azmerashiros.com</a>
-      <p data-i18n="footer.tagline">Authentic Ethiopian flavors, served fresh every day, in Bole & 22, Addis.</p>
+      <p data-i18n="footer.tagline">Authentic Ethiopian flavors, served fresh every day, in Bole, Addis Ababa.</p>
       <div class="footer__social">
         <a href="https://facebook.com/azmerashiro" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
-        <a href="https://instagram.com/azmerashiroandcatering" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
-        <a href="https://wa.me/251968809170" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8.2 19L3 21Z"/></svg></a>
+        <a href="https://instagram.com/azmerashiro" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="https://wa.me/251XXXXXXXXX" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8.2 19L3 21Z"/></svg></a>
       </div>
     </div>
 
@@ -590,10 +550,10 @@
       <ul>
         <li><a href="#menu" data-i18n="nav.menu">Menu</a></li>
         <li><a href="#location" data-i18n="nav.location">Location</a></li>
-        <li><a href="https://wa.me/251968809170" target="_blank" rel="noopener" data-i18n="contact.whatsapp">WhatsApp</a></li>
-        <li><a href="tel:+251968809170">+251 96 880 9170</a></li>
+        <li><a href="https://wa.me/251XXXXXXXXX" target="_blank" rel="noopener" data-i18n="contact.whatsapp">WhatsApp</a></li>
+        <li><a href="tel:+251XXXXXXXXX">+251 XX XXX XXXX</a></li>
         <li><a href="https://facebook.com/azmerashiro" target="_blank" rel="noopener" data-i18n="contact.facebook">Facebook</a></li>
-        <li><a href="https://instagram.com/azmerashiroandcatering" target="_blank" rel="noopener" data-i18n="contact.instagram">Instagram</a></li>
+        <li><a href="https://instagram.com/azmerashiro" target="_blank" rel="noopener" data-i18n="contact.instagram">Instagram</a></li>
       </ul>
     </div>
 
@@ -611,10 +571,10 @@
 
 <!-- ============ FLOATING ACTIONS ============ -->
 <div class="floating-actions">
-  <a href="https://wa.me/251968809170" class="fab fab--whatsapp" aria-label="Message us on WhatsApp" target="_blank" rel="noopener">
+  <a href="https://wa.me/251XXXXXXXXX" class="fab fab--whatsapp" aria-label="Message us on WhatsApp" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8.2 19L3 21Z"/><path d="M8.5 9.5c0 3.5 2.5 6 6 6l1.3-2.1-2.6-1.2-1 1a5.2 5.2 0 0 1-2.4-2.4l1-1-1.2-2.6L8.5 8"/></svg>
   </a>
-  <a href="tel:+251968809170" class="fab fab--call" aria-label="Call Azmera Shiro">
+  <a href="tel:+251XXXXXXXXX" class="fab fab--call" aria-label="Call Azmera Shiro">
     <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/></svg>
   </a>
 </div>
